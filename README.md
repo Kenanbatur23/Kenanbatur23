@@ -1,11 +1,9 @@
 <p align="center">
-  <img src="./assets/dojo-banner.svg" alt="Animated dojo scene: an owl sage meditating inside an atom, a capybara warrior doing a flying kick, and a hedgehog sensei sharing physics wisdom under a full moon" width="100%" />
+  <img src="./assets/plasma-banner.svg" alt="Animated tokamak: a glowing plasma ring inside toroidal field coils, with charged particles following a helical magnetic field line" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F7C948&center=true&vCenter=true&width=640&lines=Physics+Engineer+%E2%9A%9B%EF%B8%8F;PCB+%26+avionics+designer+%F0%9F%9A%80;Lightning+risk+%E2%9A%A1+meets+software;Always+learning%2C+always+building." alt="Typing animation: Physics Engineer, PCB and avionics designer, lightning risk meets software, always learning and building" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=1000&color=C9A7FF&center=true&vCenter=true&width=620&lines=Physics+Engineer;Plasma+physics+%C2%B7+Fusion+energy;Magnetic+confinement+%C2%B7+Tokamaks;Physics+%E2%86%92+Electronics+%E2%86%92+Code" alt="Typing animation: Physics Engineer, plasma physics and fusion energy, magnetic confinement and tokamaks, physics to electronics to code" />
 </p>
 
 <p align="center">
@@ -14,42 +12,45 @@
   <a href="https://github.com/Kenanbatur23"><img src="https://img.shields.io/badge/GitHub-Kenanbatur23-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
----
+## ⚛️ About
 
-## 🥋 Welcome to the Physics Dojo
+I'm a **physics engineer** focused on the fourth state of matter: **plasma physics and fusion energy**.
+My path runs from physics to electronics to code. I design PCBs and avionics, write embedded C/C++,
+and build Python and C++ tools that turn physical models into working software.
 
-```python
-class Kenan:
-    title    = "Physics Engineer"
-    style    = "Way of the Equation"          # first principles before shortcuts
-    trains   = ["PCB design", "avionics", "embedded C/C++", "Python"]
-    mission  = "Turn physics into hardware and software that works"
-
-    def train(self):
-        while True:
-            self.learn()
-            self.build()
-```
-
-> *“Inner peace is just minimum potential energy.”* — the Hedgehog Sensei
-
-## 📜 Training Scrolls
-
-| Scroll | What I built | Tools |
-|---|---|---|
-| ⚡ [Lightning Risk Assessment Software](https://github.com/Kenanbatur23/lightning-risk-assessment-software) | Lightning risk analysis program that calculates risk values and generates a ~20-page report. Built with fellow interns. | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) |
-| ⚡ [Lightning Risk Assessment v2](https://github.com/Kenanbatur23/lightning-risk-assessment-software-v2) | Next iteration of the lightning risk tool | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) |
-| 🚀 [Model Rocket Avionics (Teknofest)](https://github.com/Kenanbatur23/ModeL-Rocket-PCB-Design) | Avionics system for the Prusa Rocket Team's Teknofest model rocket | ![Altium](https://img.shields.io/badge/Altium-A5915F?style=flat) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1765F6?style=flat&logo=easyeda&logoColor=white) |
-| 🚀 [Model Rocket PCB 2023](https://github.com/Kenanbatur23/Model-Rocket-PCB-Design-2023) | Avionics board for a model rocket, designed in Eagle | ![Eagle](https://img.shields.io/badge/Eagle-0696D7?style=flat&logo=autodesk&logoColor=white) |
-| 🔤 [Eagle Font Size Script](https://github.com/Kenanbatur23/Eagle-Font-Size-Script) | Automatically resizes all texts on a PCB to the same size | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
-| 🧬 [Genetic Algorithm](https://github.com/Kenanbatur23/Genetic_algorithm) | Genetic algorithm example | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
-
-## 🛠️ Weapons of Choice
+## 🔥 The Reaction Behind the Sun
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="./assets/fusion-reaction.svg" alt="Animation of deuterium–tritium fusion producing a 3.5 MeV helium-4 nucleus and a 14.1 MeV neutron" width="100%" />
+</p>
+
+## 🧲 Plasma Field Notes
+
+| Quantity | Expression | Meaning |
+|---|---|---|
+| Debye length | $\lambda_D = \sqrt{\dfrac{\varepsilon_0 k_B T_e}{n_e e^2}}$ | Distance over which a plasma screens out electric charge |
+| Electron plasma frequency | $\omega_{pe} = \sqrt{\dfrac{n_e e^2}{\varepsilon_0 m_e}}$ | Natural oscillation frequency of the electrons |
+| Larmor radius | $r_L = \dfrac{m v_\perp}{\lvert q \rvert B}$ | Radius of a charged particle's gyration around a field line |
+| Plasma beta | $\beta = \dfrac{2 \mu_0 p}{B^2}$ | Plasma pressure relative to magnetic pressure |
+| Lawson triple product (D–T) | $n T \tau_E \gtrsim 3 \times 10^{21}\ \mathrm{keV\,s\,m^{-3}}$ | Condition for a self-heating, ignited fusion plasma |
+
+## 🧪 Experiments
+
+| Project | Description | Stack |
+|---|---|---|
+| ⚡ [Lightning Risk Assessment Software](https://github.com/Kenanbatur23/lightning-risk-assessment-software) | Calculates lightning risk values and generates a ~20-page report. Built as a team of three interns. | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) |
+| ⚡ [Lightning Risk Assessment v2](https://github.com/Kenanbatur23/lightning-risk-assessment-software-v2) | Second version of the lightning risk tool | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) |
+| 🚀 [Model Rocket Avionics (Teknofest)](https://github.com/Kenanbatur23/ModeL-Rocket-PCB-Design) | Avionics system for the Prusa Rocket Team's Teknofest model rocket | ![Altium](https://img.shields.io/badge/Altium-A5915F?style=flat) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1765F6?style=flat&logo=easyeda&logoColor=white) |
+| 🚀 [Model Rocket PCB 2023](https://github.com/Kenanbatur23/Model-Rocket-PCB-Design-2023) | Avionics board for a model rocket | ![Eagle](https://img.shields.io/badge/Eagle-0696D7?style=flat&logo=autodesk&logoColor=white) |
+| 🔤 [Eagle Font Size Script](https://github.com/Kenanbatur23/Eagle-Font-Size-Script) | Sets every text on a PCB layout to the same size | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 🧬 [Genetic Algorithm](https://github.com/Kenanbatur23/Genetic_algorithm) | A genetic algorithm implemented in Python | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+
+## 🛠️ Toolkit
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <br/>
@@ -59,5 +60,5 @@ class Kenan:
 </p>
 
 <p align="center">
-  <img src="./assets/dojo-footer.svg" alt="Swaying lanterns: The dojo is always open" width="100%" />
+  <img src="./assets/plasma-footer.svg" alt="Animated plasma waves with the line: Keep it hot. Keep it confined." width="100%" />
 </p>
