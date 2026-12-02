@@ -9,23 +9,3 @@
   <a href="https://absorbed-amaranthus-74d.notion.site/Kenan-Batur-adea2341faf544f7b164b6fe969967da"><img src="https://img.shields.io/badge/Notion-Portfolio-FFFFFF?style=for-the-badge&logo=notion&logoColor=black" alt="Notion portfolio" /></a>
 </p>
 
-## ⚡ About Me
-
-I'm Kenan, a physics engineer who has been chasing high voltage since middle school.
-
-My path runs through rockets, circuit boards and storm clouds, and it points to one destination:
-**plasma physics and fusion energy**. I've done R&D on lightning protection and detection devices,
-I have a published patent application for harvesting energy from storm clouds, and my senior thesis
-was a **fusor**, a compact machine that traps a glowing star of plasma inside a vacuum jar.
-
-I'm happiest when I'm building something that didn't exist yesterday.
-
-## 🛤️ From Lightning to Fusion
-
-<p align="center">
-  <img src="./assets/journey.svg" alt="A spark travels through six milestones: high-voltage tinkering, model rockets, electronics, lightning R&amp;D, a cloud-energy patent, and fusion" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/plasma-globe.svg" alt="A plasma globe with dancing filaments. Thanks for visiting the lab. Let's build something electric." width="100%" />
-</p>
