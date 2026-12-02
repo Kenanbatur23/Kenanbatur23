@@ -92,15 +92,6 @@ I'm happiest when I'm building something that didn't exist yesterday.
 - 🧲 **Thermomagnetic system for Alnico magnets**: an engineering design project for a local setup that raises the coercivity of permanent magnets used in navigation devices.
 - 🌬️ **CFD analysis of a lightning-rod pole**: wind and structural multiphysics to check whether a lightning-rod mast can lift off its base in a storm.
 - 🦾 **[Bionic hand](https://www.youtube.com/watch?v=lVcr5aIclVo)**: designed for a friend born without three fingers, and documented on video.
-- 🌙 **A Moon Mission Without Calculus**: an essay that plans a Moon trip using only the geometry of Eratosthenes and Al-Biruni.
-- 🔋 **[Battery capacity guide](https://akademi.robolinkmarket.com/pil-kapasitesi-hesabi-nasil-yapilir/)**: a practical guide (in Turkish) for students building competition robots.
-
-## 🌐 Community
-
-- 🌟 **Fusor.net Plasma Club**: inducted member
-- 🇹🇷 **Türkiye Integrated Fusion Network**: board member
-- 🚀 **Teknofest model rocket competitions**: finalist in both low- and medium-altitude categories
-- ⚛️ **Turkish Physical Society**: National Particle Accelerators and Detectors Summer School
 
 ## 🧰 Workbench
 
@@ -117,11 +108,6 @@ I'm happiest when I'm building something that didn't exist yesterday.
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
 </p>
 
-## 🎨 Off the Clock
-
-I 3D-print for fun. I once ran a small studio, Viyuvtech, just to pay off my first printer.
-My shelf holds busts of Einstein and Marie Curie, a sound-reactive desk lamp, movie-prop replicas,
-and figurines of the people who shaped me.
 
 <p align="center">
   <img src="./assets/plasma-globe.svg" alt="A plasma globe with dancing filaments. Thanks for visiting the lab. Let's build something electric." width="100%" />
