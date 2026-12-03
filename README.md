@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Lightning strikes a glass bell jar where a fusor glows in star mode around a bright plasma core. Kenan Batur, physics engineer. Harvesting the sky. Confining the stars." width="100%" />
+  <img src="./assets/hero.svg" alt="Lightning strikes a glass bell jar where a fusor glows in star mode around a bright plasma core. A small rocket launches past the clouds. Kenan Batur, physics engineer." width="100%" />
 </p>
 
 <p align="center">
@@ -7,5 +7,17 @@
   <a href="https://www.youtube.com/@KenanBatur-physic"><img src="https://img.shields.io/badge/YouTube-Lab_videos-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://www.thingiverse.com/kenanbatur/designs"><img src="https://img.shields.io/badge/Thingiverse-Designs-248BFB?style=for-the-badge&logo=thingiverse&logoColor=white" alt="Thingiverse" /></a>
   <a href="https://absorbed-amaranthus-74d.notion.site/Kenan-Batur-adea2341faf544f7b164b6fe969967da"><img src="https://img.shields.io/badge/Notion-Portfolio-FFFFFF?style=for-the-badge&logo=notion&logoColor=black" alt="Notion portfolio" /></a>
+</p>
+
+<p align="center">
+  <a href="https://absorbed-amaranthus-74d.notion.site/Kenan-Batur-adea2341faf544f7b164b6fe969967da"><img src="./assets/portfolio.svg" alt="Explore my portfolio: projects, prototypes and lab notes" width="100%" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/fusion.svg" alt="A deuterium and a tritium nucleus collide and fuse in a bright flash, leaving a helium nucleus while a fast neutron flies away" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/physicists.svg" alt="Cartoon Einstein touches a plasma globe and his hair stands on end while Feynman plays the bongos" width="100%" />
 </p>
 

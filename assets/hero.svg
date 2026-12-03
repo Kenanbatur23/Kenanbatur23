@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="t d">
 <title id="t">Kenan Batur — from lightning to fusion</title>
-<desc id="d">Animated scene: lightning strikes from a storm cloud into a glass bell jar where a fusor glows in star mode, its spherical grid slowly turning around a bright plasma core.</desc>
+<desc id="d">Animated scene: a small rocket launches past the clouds while lightning strikes from a storm cloud into a glass bell jar where a fusor glows in star mode, its spherical grid slowly turning around a bright plasma core.</desc>
 <style>
   .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
   .mono { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; }
@@ -97,6 +97,30 @@
 </g>
 <rect class="flash" width="900" height="420" fill="#d9c2ff"/>
 
+
+<!-- ============ ROCKET ============ -->
+<path id="flight" d="M462,470 C462,360 468,250 500,170 C530,95 600,40 720,-70" fill="none"/>
+<g>
+  <circle r="7" fill="#cdb8ff" opacity="0"><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.55;1" calcMode="linear" begin="0.18s"><mpath href="#flight"/></animateMotion><animate attributeName="opacity" values="0;.35;0;0" keyTimes="0;.1;.4;1" dur="9s" begin="0.18s" repeatCount="indefinite"/><animate attributeName="r" values="4;16;22;22" keyTimes="0;.2;.4;1" dur="9s" begin="0.18s" repeatCount="indefinite"/></circle>
+  <circle r="7" fill="#cdb8ff" opacity="0"><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.55;1" calcMode="linear" begin="0.36s"><mpath href="#flight"/></animateMotion><animate attributeName="opacity" values="0;.3;0;0" keyTimes="0;.1;.4;1" dur="9s" begin="0.36s" repeatCount="indefinite"/><animate attributeName="r" values="4;14;20;20" keyTimes="0;.2;.4;1" dur="9s" begin="0.36s" repeatCount="indefinite"/></circle>
+  <circle r="7" fill="#cdb8ff" opacity="0"><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.55;1" calcMode="linear" begin="0.54s"><mpath href="#flight"/></animateMotion><animate attributeName="opacity" values="0;.25;0;0" keyTimes="0;.1;.4;1" dur="9s" begin="0.54s" repeatCount="indefinite"/><animate attributeName="r" values="4;12;18;18" keyTimes="0;.2;.4;1" dur="9s" begin="0.54s" repeatCount="indefinite"/></circle>
+</g>
+<g>
+  <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;1" keyTimes="0;.55;1" calcMode="linear"><mpath href="#flight"/></animateMotion>
+  <!-- rocket drawn pointing +x, centred at origin -->
+  <g transform="scale(1.1)">
+    <path d="M-20,-3 L-34,0 L-20,3 Z" fill="#ffd27a"><animate attributeName="d" values="M-20,-4 L-36,0 L-20,4 Z;M-20,-3 L-29,0 L-20,3 Z;M-20,-4 L-38,0 L-20,4 Z" dur=".18s" repeatCount="indefinite"/></path>
+    <path d="M-20,-2 L-27,0 L-20,2 Z" fill="#ffffff"/>
+    <path d="M-14,-6 L-24,-15 L-20,-6 Z" fill="#b45cff"/>
+    <path d="M-14,6 L-24,15 L-20,6 Z" fill="#b45cff"/>
+    <path d="M-20,-7 L8,-7 Q24,-6 30,0 Q24,6 8,7 L-20,7 Q-22,0 -20,-7 Z" fill="#f2ecff" stroke="#cdb8ff" stroke-width="1"/>
+    <path d="M14,-6.4 Q24,-5 30,0 Q24,5 14,6.4 Z" fill="#b45cff"/>
+    <circle cx="2" cy="0" r="4" fill="#3b2a6b" stroke="#b45cff" stroke-width="1.6"/>
+    <circle cx="3" cy="-1.2" r="1.3" fill="#ffffff" opacity=".8"/>
+    <path d="M-20,0 L-12,0" stroke="#b45cff" stroke-width="1" opacity=".5"/>
+  </g>
+</g>
+
 <!-- ============ FUSOR ============ -->
 <!-- bench -->
 <rect x="510" y="390" width="300" height="14" rx="3" fill="#221a38"/>
@@ -146,11 +170,11 @@
 <circle cx="666" cy="108" r="6" fill="#8d8aa3"/>
 
 <!-- ============ TEXT ============ -->
+<g transform="translate(0,22)">
 <text x="46" y="150" class="mono" font-size="14" fill="#c9a6ff" letter-spacing="2">lightning · plasma · fusion</text>
 <text x="44" y="206" class="sans" font-size="50" font-weight="800" letter-spacing="1.5" fill="url(#name)">KENAN BATUR</text>
 <text x="46" y="242" class="sans" font-size="16" font-weight="600" letter-spacing="6" fill="#efe6ff">PHYSICS ENGINEER</text>
 <line x1="46" y1="266" x2="210" y2="266" stroke="#b98cff" stroke-width="2"/>
-<text x="46" y="300" class="sans" font-size="19" font-style="italic" fill="#ffffff">Harvesting the sky.</text>
-<text x="46" y="328" class="sans" font-size="19" font-style="italic" fill="#d9c2ff">Confining the stars.</text>
+</g>
 </g>
 </svg>
