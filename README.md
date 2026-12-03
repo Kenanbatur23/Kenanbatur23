@@ -10,14 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://absorbed-amaranthus-74d.notion.site/Kenan-Batur-adea2341faf544f7b164b6fe969967da"><img src="./assets/portfolio.svg" alt="Explore my portfolio: projects, prototypes and lab notes" width="100%" /></a>
+  <a href="https://absorbed-amaranthus-74d.notion.site/Kenan-Batur-adea2341faf544f7b164b6fe969967da"><img src="./assets/portfolio.svg" alt="Explore my portfolio" width="100%" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/fusion.svg" alt="A deuterium and a tritium nucleus collide and fuse in a bright flash, leaving a helium nucleus while a fast neutron flies away" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/physicists.svg" alt="Cartoon Einstein touches a plasma globe and his hair stands on end while Feynman plays the bongos" width="100%" />
+  <img src="./assets/fusion-lab.svg" alt="Pixel-art scene: tiny Einstein and Feynman run a fusion experiment, the device blows up and both are thrown backwards, landing dazed with stars circling their heads" width="100%" />
 </p>
 
